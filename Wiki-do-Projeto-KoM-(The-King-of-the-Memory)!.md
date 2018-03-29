@@ -1,5 +1,3 @@
-# Bem-vindo a Wiki do Projeto KoM (The King of the Memory)!
-
 ## Descrição do jogo
 
 O nosso software será um jogo, chamado “The King of the Memory”, que busca ensinar inglês a crianças a partir de 6 anos de idade através de associações entre imagens (bem representativas) e seus devidos significados escritos em inglês. 
