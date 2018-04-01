@@ -9,3 +9,28 @@ Nós escolhemos a linguagem de programação scratch por se tratar de uma lingua
 Scratch nos possibilita trabalhar com imagens, fotos, músicas, criar desenhos, mudar a aparência e entre outros. Sua programação é inteiramente visual.
 O ambiente de desenvolvimento pode ser baixado gratuitamente em sua página. Já existem versões para Windows, Mac OS X, GNU/Linux e está disponível em mais de 40 línguas, sendo o Português uma delas.
 
+## Como usar o sistema?
+
+O jogo estará disponível para ser utilizado offline em desktop.
+Ao iniciar o jogo, vai para uma tela inicial que possui botão com a opção jogar, ao clicar nesse botão o usuário vai próxima tela onde receberá algumas instruções de como seguir no jogo, caso ele escolha realizar o treino, ele deve escolher uma dentre as opções de treinamento disponíveis que são cores, animais, números e objetos, onde cada item possui imagens com suas respectivas traduções para o inglês, e o usuário deverá associar o nome em português com sua respectiva imagem com tradução, e após seguir para o jogo da memória . Caso escolha ir direto ao jogo da memória, seguirá para tela do jogo, para concluir o jogo o usuário deverá associar a imagem a seu significado em inglês de forma correta. Como o jogo aborda uma prática construtivista o usuário escolhe se quer treinar ou ir direto ao jogo.   
+
+## Possíveis funcionalidades
+
+Treinamento,
+Jogo da memória, e
+Possibilidade de alguma pontuação extra de acordo com o desempenho no treinamento.
+
+## Planejamento de entregas
+
+1ª entrega
+Algo como um protótipo com o treinamento total ou parcialmente implementado.
+2ª entrega
+Treinamento implementado e alguma implementação da parte principal (jogo da memória).
+3ª entrega
+Implementação completa do jogo e se possível, a implementação de alguma funcionalidade bônus (que pode ser sugerida pela equipe ou pelo cliente).
+
+## Metodologia de desenvolvimento
+
+	Acreditamos que a metodologia de desenvolvimento mais adequada seja a metodologia ágil SCRUM, onde temos mais flexibilidade nos requisitos e fazemos entregas frequentes, tendo assim mais facilidade para moldar o software de acordo com o cliente deseja.
+
+
