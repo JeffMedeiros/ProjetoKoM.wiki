@@ -23,11 +23,11 @@ Possibilidade de alguma pontuação extra de acordo com o desempenho no treiname
 ## Planejamento de entregas
 
 * 1ª entrega
-* * Algo como um protótipo com o treinamento total ou parcialmente implementado.
+  * Algo como um protótipo com o treinamento total ou parcialmente implementado.
 * 2ª entrega
-* * Treinamento implementado e alguma implementação da parte principal (jogo da memória).
+  * Treinamento implementado e alguma implementação da parte principal (jogo da memória).
 * 3ª entrega
-* * Implementação completa do jogo e se possível, a implementação de alguma funcionalidade bônus (que pode ser sugerida pela equipe ou pelo cliente).
+  * Implementação completa do jogo e se possível, a implementação de alguma funcionalidade bônus (que pode ser sugerida pela equipe ou pelo cliente).
 
 ## Metodologia de desenvolvimento
 
