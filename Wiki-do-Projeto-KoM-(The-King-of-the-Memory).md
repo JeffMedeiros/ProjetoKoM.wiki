@@ -22,15 +22,15 @@ Possibilidade de alguma pontuação extra de acordo com o desempenho no treiname
 
 ## Planejamento de entregas
 
-1ª entrega
-Algo como um protótipo com o treinamento total ou parcialmente implementado.
-2ª entrega
-Treinamento implementado e alguma implementação da parte principal (jogo da memória).
-3ª entrega
-Implementação completa do jogo e se possível, a implementação de alguma funcionalidade bônus (que pode ser sugerida pela equipe ou pelo cliente).
+* 1ª entrega
+* * Algo como um protótipo com o treinamento total ou parcialmente implementado.
+* 2ª entrega
+* * Treinamento implementado e alguma implementação da parte principal (jogo da memória).
+* 3ª entrega
+* * Implementação completa do jogo e se possível, a implementação de alguma funcionalidade bônus (que pode ser sugerida pela equipe ou pelo cliente).
 
 ## Metodologia de desenvolvimento
 
-	Acreditamos que a metodologia de desenvolvimento mais adequada seja a metodologia ágil SCRUM, onde temos mais flexibilidade nos requisitos e fazemos entregas frequentes, tendo assim mais facilidade para moldar o software de acordo com o cliente deseja.
+Acreditamos que a metodologia de desenvolvimento mais adequada seja a metodologia ágil SCRUM, onde temos mais flexibilidade nos requisitos e fazemos entregas frequentes, tendo assim mais facilidade para moldar o software de acordo com o cliente deseja.
 
 
