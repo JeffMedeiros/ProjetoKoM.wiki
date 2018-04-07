@@ -1,6 +1,6 @@
 ## Descrição do jogo
 
-O nosso software será um jogo, chamado “The King of the Memory”, que busca ensinar inglês a crianças a partir de 6 anos de idade através de associações entre imagens (bem representativas) e seus devidos significados escritos em inglês. 
+O nosso software será um jogo, chamado “The King of Memory”, que busca ensinar inglês a crianças a partir de 6 anos de idade através de associações entre imagens (bem representativas) e seus devidos significados escritos em inglês. 
 Desta forma, o software busca ajudá-las a começarem a desenvolver um entendimento do idioma bem básico de forma fácil, visto que pela teoria de Piaget, é mais ou menos a partir dessa faixa que nosso software buscará abranger que as crianças têm mais facilidade de aprendizado e quem sabe em projetos futuros possamos abordar um nível mais avançado da língua para outras faixas etárias.
 
 ## Linguagem escolhida
