@@ -32,3 +32,7 @@ Possibilidade de alguma pontuação extra de acordo com o desempenho no treiname
 ## Metodologia de desenvolvimento
 
 Acreditamos que a metodologia de desenvolvimento mais adequada seja a metodologia ágil SCRUM, onde temos mais flexibilidade nos requisitos e fazemos entregas frequentes, tendo assim mais facilidade para moldar o software de acordo com o cliente deseja.
+
+## Link do jogo
+
+https://drive.google.com/open?id=1tQvgNC1nk2kQz4DifsNY_2JkQ0kx77vB
